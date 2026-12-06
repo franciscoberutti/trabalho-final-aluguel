@@ -1,0 +1,24 @@
+@startuml
+skinparam componentStyle uml2
+
+package "Navegador" {
+  component "Interface web\nReact e CSS" as Views
+}
+package "Servidor (Node.js)" {
+  component "API JSON\nExpress" as HTTP
+  component "Controllers" as Controllers
+  component "Sessão e autorização\nExpress Session / connect-mongo" as Sessao
+  component "Serviço de clientes" as Clientes
+  component "Persistência de clientes\nMongoose" as Persistencia
+}
+database MongoDB
+
+Views --> HTTP : HTTP / JSON
+HTTP ..> Sessao
+HTTP ..> Controllers
+Controllers ..> Clientes : operações de cadastro
+Sessao ..> Clientes : consulta de cliente
+Clientes ..> Persistencia
+Sessao --> MongoDB : sessoes
+Persistencia --> MongoDB : clientes
+@enduml
