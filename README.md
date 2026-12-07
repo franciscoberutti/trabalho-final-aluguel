@@ -242,8 +242,8 @@ Crie uma branch para a alteração, descreva as mudanças no Pull Request e atua
 
 ## Agradecimentos
 
-À PUC Minas e ao Prof. Dr. João Paulo Aramuni pelo enunciado e pelo template de documentação.
+À PUC Minas, ao Prof. Rommel Carneiro pelo lecionamento da disciplina e ao Prof. Dr. João Paulo Aramuni pelo template de documentação.
 
 ## Licença
 
-Projeto acadêmico. Licença de distribuição a definir.
+Projeto acadêmico. 
